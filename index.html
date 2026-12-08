@@ -1946,7 +1946,7 @@ function TRACO(r){ return r&&r.p?`<svg class="tr" viewBox="0 0 1000 ${Math.round
    vêm sob demanda (intenção: hover na lista ou num card) e, com a home parada, uma a uma em segundo plano. */
 const PAGINAS={}, CARREGANDO={};
 /* Atualizar este selo em cada publicação evita que o Safari reutilize um case antigo. */
-const REV_PAGINAS='20261129-1520';
+const REV_PAGINAS='20261208-1010';
 window.__pagina=(id,html)=>{
   if(id==='pais-do-forro'){
     html=html.replace('<style data-comum="base"></style>','<style data-comum="base"></style><style>.pl-expande figure[style*="--media-focus"]>img,.pl-expande figure[style*="--media-focus"]>video{object-position:var(--media-focus)!important}</style>');
@@ -1978,6 +1978,8 @@ const PROJETOS=[
   capa:'recursos/emb/c7bc8cf5ea7bb0.webp',obvio:'Venha cortar o cabelo com o Di.',desob:'Uma pausa para sua arte brilhar.'},
  {id:'jonas',nome:'Team Jonas',titulo:'Encontre seu ritmo',problema:'sistema de marca',cliente:'Jonas Reis · Team Jonas',criacao:'mundinhoalan',ano:'2024',c1:'#3247c2',c2:'#1a1a24',grad:'#3757e5',mold:[0, -8, 100, 116, 50, 50],
   capa:'recursos/emb/2ce357818aa0ce.webp',obvio:'Treine com o personal Jonas Reis.',desob:'Entra pro time. No seu ritmo.'},
+ {id:'dexavando',nome:'Dexavando',titulo:'Bora viajar?',problema:'marca de podcast',cliente:'Dexavando Podcast',criacao:'mundinhoalan',ano:'2020',c1:'#7505aa',c2:'#31085f',grad:'#059e7a',mold:[0, -6, 100, 118, 50, 50],
+  capa:'recursos/emb/e16d3363716e9d.webp',obvio:'Ouça nosso podcast sobre maconha.',desob:'O tabu virou desenho animado e sentou na roda: bora viajar?'},
  {id:'pais-do-forro',nome:'Sergipe é o País do Forró',titulo:'Em junho, viramos país',problema:'concorrência pública',cliente:'Governo de Sergipe',criacao:'Conceito Comunicação Integrada',ano:'2024',c1:'#2340a8',c2:'#16296e',grad:'#2340a8',mold:[0, -6, 100, 118, 50, 50],
   capa:'recursos/emb/350a357357757b.webp',obvio:'São João é milho, fogueira e sanfona.',desob:'Em junho, Sergipe vira país.'},
  {id:'gd-coworking',nome:'G&D Coworking',titulo:'Te encontro lá',problema:'mídias digitais',cliente:'G&D Coworking',criacao:'G2 Comunicação',ano:'2021 e 2026',c1:'#fae735',c2:'#171717',grad:'#171717',mold:[0, -6, 100, 118, 50, 50],
