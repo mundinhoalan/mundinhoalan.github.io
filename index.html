@@ -4,6 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>mundinhoalan — direção de arte. Made in Sergipe, Brazil.</title>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="recursos/icone/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="recursos/icone/apple-touch-icon.png">
 <!-- v74·alt: versão alternativa a partir da v73, com o relatório de refinamento (óbvio/desobviado, hero da home, copy de autoridade, medida de leitura) -->
 <meta name="description" content="mundinhoalan é o estúdio de direção de arte do Alan Goes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -1946,7 +1949,7 @@ function TRACO(r){ return r&&r.p?`<svg class="tr" viewBox="0 0 1000 ${Math.round
    vêm sob demanda (intenção: hover na lista ou num card) e, com a home parada, uma a uma em segundo plano. */
 const PAGINAS={}, CARREGANDO={};
 /* Atualizar este selo em cada publicação evita que o Safari reutilize um case antigo. */
-const REV_PAGINAS='20261208-1208';
+const REV_PAGINAS='20261208-1313';
 window.__pagina=(id,html)=>{
   if(id==='pais-do-forro'){
     html=html.replace('<style data-comum="base"></style>','<style data-comum="base"></style><style>.pl-expande figure[style*="--media-focus"]>img,.pl-expande figure[style*="--media-focus"]>video{object-position:var(--media-focus)!important}</style>');
@@ -1982,6 +1985,8 @@ const PROJETOS=[
   capa:'recursos/emb/760dc8e5118c6b.webp',obvio:'Ouça nosso podcast sobre maconha.',desob:'O tabu virou desenho animado e sentou na roda: bora viajar?'},
  {id:'nuplural',nome:'NuPlural',titulo:'Pluralize',problema:'coletivo e podcast',cliente:'NuPlural',criacao:'NuPlural',ano:'2020',c1:'#ff91bc',c2:'#4b1c5f',grad:'#4b1c5f',mold:[0, -6, 100, 118, 50, 50],
   capa:'recursos/emb/7032811d527a1f.webp',obvio:'Ouça nosso podcast LGBTQIAPN+.',desob:'O coletivo virou casa: a cor fica na sombra, quem entra é que traz.'},
+ {id:'linda-brasil',nome:'Linda Brasil',titulo:'Coragem para transformar',problema:'campanha a vereadora · 2020',cliente:'Linda Brasil · PSOL',criacao:'mundinhoalan',ano:'2020',c1:'#f6c03c',c2:'#6a2897',grad:'#6a2897',mold:[0, -6, 100, 118, 50, 40],
+  capa:'recursos/emb/c1c7be87eadedb.webp',obvio:'Apresentar a candidata nas redes.',desob:'Linda falando olho no olho, com Libras no canto e o número na tiara.'},
  {id:'pais-do-forro',nome:'Sergipe é o País do Forró',titulo:'Em junho, viramos país',problema:'concorrência pública',cliente:'Governo de Sergipe',criacao:'Conceito Comunicação Integrada',ano:'2024',c1:'#2340a8',c2:'#16296e',grad:'#2340a8',mold:[0, -6, 100, 118, 50, 50],
   capa:'recursos/emb/350a357357757b.webp',obvio:'São João é milho, fogueira e sanfona.',desob:'Em junho, Sergipe vira país.'},
  {id:'gd-coworking',nome:'G&D Coworking',titulo:'Te encontro lá',problema:'mídias digitais',cliente:'G&D Coworking',criacao:'G2 Comunicação',ano:'2021 e 2026',c1:'#fae735',c2:'#171717',grad:'#171717',mold:[0, -6, 100, 118, 50, 50],
