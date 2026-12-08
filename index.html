@@ -1949,7 +1949,7 @@ function TRACO(r){ return r&&r.p?`<svg class="tr" viewBox="0 0 1000 ${Math.round
    vêm sob demanda (intenção: hover na lista ou num card) e, com a home parada, uma a uma em segundo plano. */
 const PAGINAS={}, CARREGANDO={};
 /* Atualizar este selo em cada publicação evita que o Safari reutilize um case antigo. */
-const REV_PAGINAS='20261208-1324';
+const REV_PAGINAS='20261208-1720';
 window.__pagina=(id,html)=>{
   if(id==='pais-do-forro'){
     html=html.replace('<style data-comum="base"></style>','<style data-comum="base"></style><style>.pl-expande figure[style*="--media-focus"]>img,.pl-expande figure[style*="--media-focus"]>video{object-position:var(--media-focus)!important}</style>');
@@ -1986,7 +1986,7 @@ const PROJETOS=[
  {id:'nuplural',nome:'NuPlural',titulo:'Pluralize',problema:'coletivo e podcast',cliente:'NuPlural',criacao:'NuPlural',ano:'2020',c1:'#ff91bc',c2:'#4b1c5f',grad:'#4b1c5f',mold:[0, -6, 100, 118, 50, 50],
   capa:'recursos/emb/7032811d527a1f.webp',obvio:'Ouça nosso podcast LGBTQIAPN+.',desob:'O coletivo virou casa: a cor fica na sombra, quem entra é que traz.'},
  {id:'linda-brasil',nome:'Linda Brasil',titulo:'Coragem para transformar',problema:'campanha a vereadora · 2020',cliente:'Linda Brasil · PSOL',criacao:'mundinhoalan',ano:'2020',c1:'#f6c03c',c2:'#6a2897',grad:'#6a2897',mold:[0, -6, 100, 118, 50, 40],
-  capa:'recursos/emb/c1c7be87eadedb.webp',obvio:'Apresentar a candidata nas redes.',desob:'Linda falando olho no olho, com Libras no canto e o número na tiara.'},
+  capa:'recursos/emb/82d8b54ae2a27b.webp',obvio:'Apresentar a candidata nas redes.',desob:'Linda falando olho no olho, com Libras no canto e o número na tiara.'},
  {id:'pais-do-forro',nome:'Sergipe é o País do Forró',titulo:'Em junho, viramos país',problema:'concorrência pública',cliente:'Governo de Sergipe',criacao:'Conceito Comunicação Integrada',ano:'2024',c1:'#2340a8',c2:'#16296e',grad:'#2340a8',mold:[0, -6, 100, 118, 50, 50],
   capa:'recursos/emb/350a357357757b.webp',obvio:'São João é milho, fogueira e sanfona.',desob:'Em junho, Sergipe vira país.'},
  {id:'gd-coworking',nome:'G&D Coworking',titulo:'Te encontro lá',problema:'mídias digitais',cliente:'G&D Coworking',criacao:'G2 Comunicação',ano:'2021 e 2026',c1:'#fae735',c2:'#171717',grad:'#171717',mold:[0, -6, 100, 118, 50, 50],
@@ -1998,7 +1998,7 @@ const PROJETOS=[
  {id:'alese',nome:'O poder da participação',titulo:'O poder da participação',problema:'campanha institucional',cliente:'ALESE',criacao:'Conceito Comunicação Integrada',ano:'2024',c1:'#1d4fa3',c2:'#16a34a',grad:'#16a34a',mold:[0, -6, 100, 118, 50, 45],
   capa:'recursos/emb/e42b937be222d9.webp',obvio:'Participe da Assembleia.',desob:'A faixa abraça quem participa. A lei começa na gente.'},
  {id:'forro-caju',nome:'Forró Caju 2023',titulo:'Vem pra capital da alegria',problema:'evento / sazonal',cliente:'Prefeitura de Aracaju',criacao:'Conceito Comunicação Integrada',ano:'2023',c1:'#f26a1b',c2:'#d9520f',grad:'#2a4fa0',mold:[0, -6, 100, 118, 50, 40],
-  capa:'recursos/emb/aeab9a3bcad7fb.webp',obvio:'Vem pro Forró Caju, de 12 a 29 de junho.',desob:'O convite veio costurado à mão, em pano de festa.'},
+  capa:'recursos/emb/aae82bfb97cae1.webp',obvio:'Vem pro Forró Caju, de 12 a 29 de junho.',desob:'O convite veio costurado à mão, em pano de festa.'},
  {id:'ta-resolvido',nome:'Tá Resolvido',titulo:'Tá resolvido',problema:'balanço de gestão',cliente:'Governo de Sergipe',criacao:'Conceito Comunicação Integrada',ano:'2022',c1:'#0f9152',c2:'#0b5db3',grad:'#1a5fb4',mold:[0, -6, 100, 118, 50, 40],
   capa:'recursos/emb/29f8098af2c900.webp',obvio:'O governo fez muita coisa em quatro anos.',desob:'Quem diz se tá resolvido é quem foi atendido.'},
  {id:'trabalho-infantil',nome:'Trabalho Infantil',titulo:'Proteger a infância',problema:'causa pública',cliente:'Prefeitura de Aracaju',criacao:'Conceito Comunicação Integrada',ano:'2021',c1:'#3a2f26',c2:'#171618',grad:'#1d5ea6',mold:[0, -6, 100, 118, 50, 30],
